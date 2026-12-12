@@ -1,4 +1,4 @@
-# Washington House Sales Analysis
+# TOP movie analysis
 
 ## Overview
 
@@ -32,4 +32,8 @@ The charts in the 4th - directors file illustrate the financial relationship bet
 A film’s box-office performance may also depend on its lead actor. Using the actor and movie data, I, in the 5th file, compared the ten featured actors by counting how many of their films were box-office hits and how many were flops.
 
 ![Visualisation](images/actors.png)
+
+You can find more insights in my [SQL analysis](6_sql_analysis.sql). It explores whether higher ratings are associated with greater box-office revenue, which genres generate the most profit, and more.
+
+![Visuals](images/sql.png)
 
