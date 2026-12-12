@@ -188,17 +188,7 @@ SELECT
     END AS avg_price_display,
     ROUND(avg_price_per_sqft::numeric, 0) AS avg_price_per_sqft,
     ROUND(avg_living_space::numeric, 0) AS avg_living_space,
-    ROUND(avg_house_age::numeric, 1) AS avg_house_age,
-
-    ROUND(
-        ((avg_price / non_renovated_avg_price - 1) * 100)::numeric,
-        1
-    ) AS price_premium_pct,
-
-    ROUND(
-        ((avg_price_per_sqft / non_renovated_avg_ppsf - 1) * 100)::numeric,
-        1
-    ) AS price_per_sqft_premium_pct
+    ROUND(avg_house_age::numeric, 1) AS avg_house_age
 
 FROM comparison
 ORDER BY is_renovated;
