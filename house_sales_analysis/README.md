@@ -26,12 +26,12 @@ This basically shows most homes in this area sold for under $5 million.
 
 The third notebook compares median home prices across cities to help buyers find locations within their budget. Medina has the highest median price, while Skykomish has the lowest.
 
-![Visualisation](images\price_cities.png)
+![Visualisation2](images\price_cities.png)
 
 
 The fourth notebook helps explain price differences across the market by comparing home prices based on features such as waterfront access, views, renovations, basements, and property age.
 
-![Visualisation](images\fts.png)
+![Visualisation3](images\fts.png)
 
 This visualisation shows renovated houses are usually cheaper than the others. You can see the stats clearly on the 4th sql code of [this file](5_sql_analysis.sql) in this project. Result: 
 ![result](images\result_sql.png)
